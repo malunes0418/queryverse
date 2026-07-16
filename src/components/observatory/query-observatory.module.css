@@ -1,0 +1,37 @@
+.observatory {
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  background: var(--surface);
+  padding: var(--space-6);
+}
+
+.lensDescription {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--text);
+  margin: 0 0 var(--space-5);
+}
+
+.stage {
+  margin-bottom: var(--space-6);
+  min-height: 200px;
+}
+
+.railWrap {
+  margin-top: var(--space-6);
+}
+
+.railHeading {
+  font-size: 0.95rem;
+  margin: 0 0 var(--space-3);
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-family: var(--font-display);
+}
+
+@media (max-width: 640px) {
+  .observatory {
+    padding: var(--space-4);
+  }
+}

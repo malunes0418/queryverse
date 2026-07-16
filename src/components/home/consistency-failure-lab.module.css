@@ -1,0 +1,24 @@
+.mythCallout {
+  margin-top: var(--space-6);
+  padding: var(--space-5);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent);
+  border-radius: 3px;
+  max-width: var(--measure);
+}
+
+.mythClaim {
+  font-family: var(--font-display);
+  font-weight: 700;
+  margin: 0 0 var(--space-2);
+}
+
+.mythReality {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.moreLink {
+  margin-top: var(--space-4);
+  font-size: 0.9rem;
+}

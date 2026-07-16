@@ -1,0 +1,5 @@
+.intro {
+  max-width: var(--measure);
+  margin: 0 0 var(--space-6);
+  line-height: 1.7;
+}

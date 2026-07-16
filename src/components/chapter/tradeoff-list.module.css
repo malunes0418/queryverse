@@ -1,0 +1,68 @@
+.list {
+  margin: 0;
+}
+
+.entry {
+  border-top: 1px solid var(--rule);
+  padding: var(--space-5) 0;
+}
+
+.entry:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.label {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-bottom: var(--space-3);
+}
+
+.body {
+  margin: 0;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-6);
+  margin-bottom: var(--space-3);
+}
+
+.columnLabel {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin-bottom: var(--space-2);
+}
+
+.itemList {
+  margin: 0;
+  padding-left: var(--space-5);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.caveat {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  font-style: italic;
+  margin: 0;
+  border-left: none;
+}
+
+.caveatLabel {
+  font-style: normal;
+  color: var(--accent-strong);
+  font-weight: 600;
+}
+
+@media (max-width: 560px) {
+  .columns {
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+  }
+}

@@ -1,0 +1,55 @@
+.panel {
+  max-width: 100%;
+}
+
+.scoreBars {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-bottom: var(--space-6);
+}
+
+.scoreRow {
+  display: grid;
+  grid-template-columns: 110px 1fr 34px;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.scoreLabel {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.scoreTrack {
+  height: 8px;
+  background: var(--surface-sunken);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.scoreFill {
+  height: 100%;
+  background: var(--ink-2);
+}
+
+.scoreFillActive {
+  height: 100%;
+  background: var(--accent);
+}
+
+.scoreValue {
+  font-family: var(--font-code);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-align: right;
+}
+
+.explanation {
+  max-width: var(--measure);
+}
+
+.explanation p {
+  margin: 0 0 var(--space-2);
+  line-height: 1.6;
+}

@@ -1,0 +1,45 @@
+.intro {
+  max-width: var(--measure);
+  margin: 0 0 var(--space-6);
+  line-height: 1.7;
+}
+
+.map {
+  margin: 0;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: var(--space-5);
+  padding: var(--space-3) 0;
+  border-top: 1px solid var(--rule);
+}
+
+.row:first-child {
+  border-top: none;
+}
+
+.rowLabel {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.rowBody {
+  margin: 0;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.moreLink {
+  margin-top: var(--space-5);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 560px) {
+  .row {
+    grid-template-columns: 1fr;
+    gap: var(--space-1);
+  }
+}

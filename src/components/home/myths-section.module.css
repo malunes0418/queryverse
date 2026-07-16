@@ -1,0 +1,27 @@
+.list {
+  margin: 0;
+}
+
+.entry {
+  padding: var(--space-4) 0;
+  border-top: 1px solid var(--rule);
+  max-width: var(--measure);
+}
+
+.entry:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.claim {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-style: italic;
+  color: var(--text-muted);
+  margin-bottom: var(--space-2);
+}
+
+.reality {
+  margin: 0;
+  line-height: 1.65;
+}

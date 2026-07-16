@@ -1,0 +1,10 @@
+.list {
+  margin: 0;
+  padding-left: var(--space-6);
+  line-height: 1.7;
+  max-width: var(--measure);
+}
+
+.list li {
+  margin-bottom: var(--space-2);
+}

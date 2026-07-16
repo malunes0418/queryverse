@@ -1,0 +1,98 @@
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-6);
+  align-items: end;
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: var(--space-5);
+}
+
+.groupLabel {
+  display: block;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin-bottom: var(--space-2);
+}
+
+.tabs {
+  display: flex;
+  gap: var(--space-1);
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  padding: 3px;
+  background: var(--surface-sunken);
+}
+
+.tab,
+.subtab {
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  padding: var(--space-2) var(--space-4);
+  border-radius: 2px;
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.subtab {
+  font-family: var(--font-body);
+  font-weight: 400;
+  padding: var(--space-1) var(--space-3);
+}
+
+.tab[data-active="true"],
+.subtab[data-active="true"] {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  min-width: 200px;
+}
+
+.select,
+.textInput {
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  color: var(--text);
+  padding: var(--space-2) var(--space-3);
+  border-radius: 2px;
+  font-size: 0.9rem;
+  font-family: var(--font-body);
+}
+
+.range {
+  accent-color: var(--accent);
+}
+
+.shareRow {
+  margin-left: auto;
+}
+
+.copyButton {
+  border: 1px solid var(--ink-0);
+  background: var(--ink-0);
+  color: var(--paper-0);
+  padding: var(--space-2) var(--space-5);
+  border-radius: 2px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.copyButton:hover {
+  background: var(--accent-strong);
+  border-color: var(--accent-strong);
+}
+
+@media (max-width: 640px) {
+  .shareRow {
+    margin-left: 0;
+  }
+}

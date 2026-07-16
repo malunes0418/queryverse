@@ -1,0 +1,144 @@
+.wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: var(--space-6);
+  align-items: start;
+}
+
+.figure {
+  margin: 0;
+}
+
+.diagram {
+  width: 100%;
+  height: auto;
+  max-height: 380px;
+}
+
+.guideCircle {
+  fill: none;
+  stroke: var(--rule);
+  stroke-dasharray: 3 4;
+}
+
+.guideLine {
+  stroke: var(--rule);
+  stroke-width: 1;
+}
+
+.pointDim {
+  fill: var(--ink-3);
+}
+
+.pointProbed {
+  fill: var(--ink-1);
+}
+
+.pointTop {
+  fill: var(--accent);
+  stroke: var(--accent-strong);
+  stroke-width: 1.5;
+}
+
+.queryPoint {
+  fill: none;
+  stroke: var(--accent-strong);
+  stroke-width: 2.5;
+}
+
+.queryLabel {
+  font-family: var(--font-code);
+  font-size: 11px;
+  fill: var(--accent-strong);
+  text-anchor: middle;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin-top: var(--space-3);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.legendItem {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.legendDotTop,
+.legendDotProbed,
+.legendDotQuery {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.legendDotTop {
+  background: var(--accent);
+}
+
+.legendDotProbed {
+  background: var(--ink-1);
+}
+
+.legendDotQuery {
+  border: 2px solid var(--accent-strong);
+}
+
+.results {
+  border-left: 1px solid var(--rule);
+  padding-left: var(--space-6);
+}
+
+.resultsHeading {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  margin: var(--space-4) 0 var(--space-2);
+}
+
+.resultsHeading:first-child {
+  margin-top: 0;
+}
+
+.resultsList {
+  margin: 0;
+  padding-left: var(--space-5);
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.resultsList li {
+  margin-bottom: var(--space-1);
+}
+
+.score {
+  font-family: var(--font-code);
+  color: var(--text-muted);
+  font-size: 0.82em;
+}
+
+.recallNote {
+  margin-top: var(--space-3);
+  padding: var(--space-3);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent);
+  border-radius: 2px;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 720px) {
+  .wrap {
+    grid-template-columns: 1fr;
+  }
+
+  .results {
+    border-left: none;
+    padding-left: 0;
+    border-top: 1px solid var(--rule);
+    padding-top: var(--space-4);
+  }
+}

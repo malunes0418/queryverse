@@ -1,0 +1,88 @@
+.rail {
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  padding: var(--space-4);
+  background: var(--surface-raised);
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.tab {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  color: var(--text-muted);
+  padding: var(--space-2) var(--space-3);
+  border-radius: 2px;
+  font-size: 0.85rem;
+  font-family: var(--font-code);
+}
+
+.tab[data-active="true"] {
+  border-color: var(--accent);
+  color: var(--text);
+  background: var(--accent-soft);
+}
+
+.tabNumber {
+  display: inline-grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  font-size: 0.7rem;
+}
+
+.tabTitle {
+  white-space: nowrap;
+  max-width: 32ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.detail {
+  margin: var(--space-4) 0 0;
+  font-family: var(--font-body);
+  color: var(--text);
+  line-height: 1.6;
+  max-width: var(--measure);
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: var(--space-4);
+  gap: var(--space-3);
+}
+
+.navButton {
+  background: transparent;
+  border: 1px solid var(--rule);
+  color: var(--text);
+  padding: var(--space-2) var(--space-4);
+  border-radius: 2px;
+  font-size: 0.85rem;
+}
+
+.navButton:hover:not(:disabled) {
+  border-color: var(--accent);
+  color: var(--accent-strong);
+}
+
+.navButton:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+@media (max-width: 640px) {
+  .tabTitle {
+    max-width: 20ch;
+  }
+}

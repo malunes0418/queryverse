@@ -1,0 +1,49 @@
+.intro {
+  max-width: var(--measure);
+  margin: 0 0 var(--space-6);
+  line-height: 1.7;
+}
+
+.optionRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-bottom: var(--space-6);
+}
+
+.option {
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  color: var(--text-muted);
+  padding: var(--space-2) var(--space-4);
+  border-radius: 2px;
+  font-size: 0.9rem;
+}
+
+.option[data-active="true"] {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--text);
+  font-weight: 600;
+}
+
+.resultPanel {
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  padding: var(--space-6);
+  background: var(--surface-raised);
+}
+
+.scenarioDescription {
+  margin: 0 0 var(--space-6);
+  max-width: var(--measure);
+  line-height: 1.65;
+}
+
+.moreLink {
+  margin-top: var(--space-4);
+  font-size: 0.9rem;
+  display: flex;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}

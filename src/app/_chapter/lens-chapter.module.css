@@ -1,0 +1,25 @@
+.section {
+  max-width: var(--measure);
+  padding-block: var(--space-8);
+  border-top: 1px solid var(--rule);
+}
+
+.heading {
+  font-size: 1.5rem;
+  margin: 0 0 var(--space-4);
+  scroll-margin-top: var(--space-16);
+}
+
+.sourceList {
+  margin: 0;
+  padding-left: var(--space-6);
+  line-height: 1.7;
+}
+
+.sourceList li {
+  margin-bottom: var(--space-2);
+}
+
+.sourceMeta {
+  color: var(--text-muted);
+}

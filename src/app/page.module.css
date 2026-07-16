@@ -1,0 +1,9 @@
+.page {
+  padding-bottom: var(--space-16);
+}
+
+.inner {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 0 var(--space-6);
+}

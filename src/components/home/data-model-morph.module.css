@@ -1,0 +1,50 @@
+.intro {
+  max-width: var(--measure);
+  margin: 0 0 var(--space-6);
+  line-height: 1.7;
+}
+
+.plates {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.plate {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: var(--space-4);
+  align-items: baseline;
+  padding: var(--space-4) 0;
+  border-top: 1px solid var(--rule);
+}
+
+.plate:first-child {
+  border-top: none;
+}
+
+.plateNumber {
+  font-family: var(--font-code);
+  color: var(--text-faint);
+  font-size: 0.85rem;
+}
+
+.plateTitle {
+  font-size: 1.15rem;
+  margin: 0 0 var(--space-1);
+}
+
+.plateTitle a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.plateTitle a:hover {
+  color: var(--accent-strong);
+}
+
+.plateTagline {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}

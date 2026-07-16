@@ -1,0 +1,177 @@
+.figure {
+  margin: 0;
+}
+
+.caption {
+  margin-top: var(--space-3);
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  max-width: var(--measure);
+}
+
+.caption code {
+  font-size: 0.85em;
+}
+
+/* Document */
+.jsonBlock {
+  background: var(--surface-sunken);
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  padding: var(--space-4);
+  overflow-x: auto;
+  font-family: var(--font-code);
+  font-size: 0.82rem;
+  line-height: 1.6;
+  max-height: 340px;
+}
+
+/* Key-value */
+.kvDiagram {
+  width: 100%;
+  height: auto;
+  max-height: 200px;
+}
+
+.keyBox {
+  fill: var(--accent-soft);
+  stroke: var(--accent-strong);
+  stroke-width: 2;
+  rx: 2;
+}
+
+.valueBox {
+  fill: var(--surface-sunken);
+  stroke: var(--ink-2);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 3;
+  rx: 2;
+}
+
+.boxLabel {
+  font-family: var(--font-code);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  fill: var(--text-muted);
+  text-transform: uppercase;
+}
+
+.boxValue {
+  font-family: var(--font-code);
+  font-size: 12px;
+  fill: var(--text);
+}
+
+.boxValueSmall {
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: 11px;
+  fill: var(--text-muted);
+}
+
+.arrow {
+  stroke: var(--ink-2);
+  stroke-width: 2;
+  fill: none;
+}
+
+.arrowHead {
+  fill: var(--ink-2);
+}
+
+/* Wide-column */
+.tableWrap {
+  overflow-x: auto;
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.tableCaption {
+  text-align: left;
+  padding: var(--space-3) var(--space-4);
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  background: var(--surface-sunken);
+  border-bottom: 1px solid var(--rule);
+}
+
+.tableCaption code {
+  font-family: var(--font-code);
+}
+
+.table th,
+.table td {
+  padding: var(--space-2) var(--space-4);
+  text-align: left;
+  border-bottom: 1px solid var(--rule);
+}
+
+.table th {
+  font-family: var(--font-code);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+.table td code {
+  font-family: var(--font-code);
+  font-size: 0.8rem;
+}
+
+/* Graph */
+.graphDiagram {
+  width: 100%;
+  height: auto;
+  max-height: 340px;
+}
+
+.wroteEdge {
+  stroke: var(--ink-3);
+  stroke-width: 1.5;
+}
+
+.genreEdge {
+  stroke: var(--ink-3);
+  stroke-width: 1.5;
+  stroke-dasharray: 3 3;
+}
+
+.bookNode {
+  fill: var(--accent-soft);
+  stroke: var(--accent-strong);
+  stroke-width: 2;
+}
+
+.authorNode {
+  fill: var(--surface);
+  stroke: var(--ink-2);
+  stroke-width: 1.5;
+}
+
+.genreNode {
+  fill: var(--surface-sunken);
+  stroke: var(--ink-2);
+  stroke-width: 1.5;
+}
+
+.nodeLabel {
+  font-family: var(--font-body);
+  font-size: 11px;
+  fill: var(--text);
+  text-anchor: middle;
+}
+
+.bookNodeLabel {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  fill: var(--text);
+  text-anchor: middle;
+}

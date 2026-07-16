@@ -1,0 +1,63 @@
+.nav {
+  position: sticky;
+  top: 65px;
+  z-index: 30;
+  background: var(--surface);
+  border-bottom: 1px solid var(--rule);
+}
+
+.progressTrack {
+  height: 2px;
+  background: var(--rule);
+}
+
+.progressFill {
+  height: 100%;
+  width: 100%;
+  background: var(--accent);
+  transform-origin: left;
+  transform: scaleX(0);
+  transition: transform 0.1s linear;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .progressFill {
+    transition: none;
+  }
+}
+
+.list {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  display: flex;
+  gap: var(--space-5);
+  overflow-x: auto;
+  list-style: none;
+  padding: var(--space-2) var(--space-6);
+  font-size: 0.82rem;
+}
+
+.link {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--space-1);
+  color: var(--text-muted);
+  white-space: nowrap;
+  padding: var(--space-1) 0;
+  border-bottom: 2px solid transparent;
+}
+
+.link[aria-current="true"] {
+  color: var(--text);
+  border-bottom-color: var(--accent);
+}
+
+.number {
+  font-family: var(--font-code);
+  color: var(--text-faint);
+  font-size: 0.75rem;
+}
+
+.link[aria-current="true"] .number {
+  color: var(--accent-strong);
+}
